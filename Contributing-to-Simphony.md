@@ -1,0 +1,1 @@
+Please note that Simphony is licensed under the terms of the [GPLv3+](https://www.gnu.org/licenses/gpl-howto.html).
